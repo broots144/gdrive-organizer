@@ -60,8 +60,6 @@ Guarded, reversible reorganization of Google Drive (My Drive):
 Drive API metadata index with protected folders excluded by ID, aggregate
 reports for LLM review, bounded content peeks via the API, a manifest
 validator, and a journaled apply/undo executor with drive and fs backends.
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 MSG
 fi
 echo

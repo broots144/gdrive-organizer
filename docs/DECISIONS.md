@@ -11,9 +11,9 @@ recorded retroactively on 2026-11-06 from the code, docs and git history they ci
 - **D-003 (2026-09-25): the human executes.** Assistants write rules and run dry runs and
   `validate`; only the owner runs `apply --execute` and `--undo --execute` (CLAUDE.md rule 1).
 - **D-004 (2026-09-25): rules, not per-file decisions.** The taxonomy is SQL predicates over
-  `items` plus destination templates, compiled by `plan` (e9eb38e).
+  `items` plus destination templates, compiled by `plan` (3f1e9e8).
 - **D-005 (2026-09-25): removal is trash only, for exact duplicates and empty folders.** Each
-  dedupe op names the byte-identical copy that stays; undo un-trashes (995a990, 7b4e0f8).
+  dedupe op names the byte-identical copy that stays; undo un-trashes (910d036, 8ae89eb).
 - **D-006 (2026-09-25): nothing personal in git.** Personal artifacts live in gitignored
   `private/`; `scripts/leak_check.py` runs in pre-commit and commit-msg hooks; commits use the
   GitHub noreply identity.
